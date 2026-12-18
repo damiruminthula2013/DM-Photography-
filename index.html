@@ -1,11 +1,47 @@
-
 <!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
 <head>
   <meta name="google-site-verification" content="tcZmtmM94DAdQuuA-BkHWukLrDUkvNcWVv18mkAkjww" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Damiru Minthula — Nature Photography</title>
+  <title>DADM Photos and Album — Damiru Minthula Nature Photography</title>
+
+  <!-- Primary SEO Metadata & Keywords -->
+  <meta name="description" content="DADM Photos and Album (DADM Photoes and album) by Damiru Minthula — Sri Lankan nature photography, wildlife albums, rainforest trails, and landscape galleries from Gampaha." />
+  <meta name="keywords" content="DADM Photos and album, DADM Photoes and album, DADM Photos, DADM Album, Damiru Minthula, nature photography, Sri Lanka wildlife photography, Gampaha photography, photo albums" />
+  <meta name="author" content="Damiru Minthula" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DADM Photos and Album — Damiru Minthula Nature Photography" />
+  <meta property="og:description" content="Explore DADM Photos and Album: nature photography collections, wildlife shots, and albums by Damiru Minthula." />
+  <meta property="og:site_name" content="DADM Photos and Album" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DADM Photos and Album — Damiru Minthula" />
+  <meta name="twitter:description" content="Nature photography albums and galleries by Damiru Minthula from Gampaha, Sri Lanka." />
+
+  <!-- Structured Data (JSON-LD) for Google Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "DADM Photos and Album",
+      "alternateName": ["DADM Photoes and album", "DADM Photos", "Damiru Minthula Nature Photography"],
+      "description": "Nature photography albums, wildlife galleries, and landscape collections by Damiru Minthula.",
+      "creator": {
+        "@type": "Person",
+        "name": "Damiru Minthula",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gampaha",
+          "addressCountry": "LK"
+        }
+      }
+    }
+  </script>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -113,8 +149,8 @@
           </svg>
         </div>
         <div>
-          <span class="font-serif text-lg font-semibold tracking-wide text-white block leading-none">Damiru Minthula</span>
-          <span class="text-[11px] uppercase tracking-widest text-emerald-400/90 font-medium">Nature Photography</span>
+          <span class="font-serif text-lg font-semibold tracking-wide text-white block leading-none">DADM Photos and Album</span>
+          <span class="text-[11px] uppercase tracking-widest text-emerald-400/90 font-medium">Damiru Minthula · Nature</span>
         </div>
       </a>
 
@@ -143,11 +179,11 @@
       </div>
 
       <h1 class="font-serif text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
-        Capturing the Wild Heart of <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300">Nature</span>
+        DADM Photos and Album — <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-emerald-400 to-teal-300">Wild Nature</span>
       </h1>
 
       <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
-        Hi, I'm <strong class="text-white font-semibold">Damiru Minthula</strong> — 14 years old, Grade 9 student, and passionate Nature Photographer capturing the beauty of wildlife and landscapes.
+        Welcome to <strong class="text-white font-semibold">DADM Photos and Album</strong> (also searched as DADM Photoes and album) by <strong class="text-white font-semibold">Damiru Minthula</strong> — 14 years old, Grade 9 student, and passionate Nature Photographer capturing wildlife and landscapes.
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -196,7 +232,7 @@
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <span class="text-xs uppercase tracking-[0.2em] text-emerald-400 font-semibold">Collections</span>
-          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">All Photography Albums</h2>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">All DADM Photography Albums</h2>
         </div>
         <div id="albums-count-label" class="text-sm text-slate-400">0 collections</div>
       </div>
@@ -211,7 +247,7 @@
   <!-- Footer with subtle Admin Portal hyperlink -->
   <footer class="mt-20 border-t border-white/5 glass-strong">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
-      <p>© <span id="footer-year"></span> Damiru Minthula · Nature Photography · Gampaha, Sri Lanka.</p>
+      <p>© <span id="footer-year"></span> DADM Photos and Album · Damiru Minthula · Gampaha, Sri Lanka.</p>
       <div class="flex items-center gap-4">
         <span class="hidden sm:inline text-slate-600">|</span>
         <button id="open-admin-link" class="text-xs text-slate-500 hover:text-emerald-400 underline underline-offset-4 transition cursor-pointer">
@@ -272,7 +308,7 @@
         </svg>
       </button>
 
-      <img id="lb-img" src="" alt="" class="max-h-[68vh] max-w-full object-contain rounded-xl shadow-2xl select-none transition-opacity duration-300" />
+      <img id="lb-img" src="" alt="DADM Photos and Album full view" class="max-h-[68vh] max-w-full object-contain rounded-xl shadow-2xl select-none transition-opacity duration-300" />
 
       <button onclick="nextPhoto()" class="absolute right-2 sm:right-5 z-10 p-3 rounded-full bg-black/60 hover:bg-emerald-500 hover:text-obsidian text-white border border-white/15 transition" aria-label="Next photo">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -522,7 +558,7 @@ create policy "Public photos bucket" on storage.objects
     let supabaseBucket = 'photos';
     let isConnectedToSupabase = false;
 
-    let albums = []; // Array of { id, album_name, place_taken, date_taken, description, created_at, photos: [...] }
+    let albums = [];
     let lightboxPhotos = [];
     let lightboxIndex = 0;
     let lightboxAlbumName = '';
@@ -716,7 +752,6 @@ create policy "Public photos bucket" on storage.objects
           throw new Error('Secret API keys cannot be used in the browser. Use your Publishable or anon public key instead.');
         }
         const client = window.supabase.createClient(url, key);
-        // Test connection by reading albums table
         const { error } = await client.from('albums').select('id').limit(1);
         if (error) throw error;
 
@@ -817,14 +852,14 @@ create policy "Public photos bucket" on storage.objects
       // Latest Album Spotlight
       const latestContainer = document.getElementById('latest-album-container');
       if (albums.length === 0) {
-        latestContainer.innerHTML = `<div class="text-center py-12 text-slate-400">No albums yet. Open the Admin Portal to add your first nature photography album!</div>`;
+        latestContainer.innerHTML = `<div class="text-center py-12 text-slate-400">No albums yet. Open the Admin Portal to add your first DADM Photos and Album collection!</div>`;
       } else {
         const latest = albums[0];
         const previewPhotos = (latest.photos || []).slice(0, 6);
         const thumbsHtml = previewPhotos.map((p, idx) => `
           <button onclick="openLightboxForAlbum('${escapeHtml(latest.id)}', ${idx})"
             class="thumb-zoom relative aspect-[4/3] rounded-2xl overflow-hidden bg-black/40 border border-white/10 focus:outline-none group">
-            <img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.title || latest.album_name)}"
+            <img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.title || latest.album_name)} — DADM Photos and Album"
               onerror="this.src='https://placehold.co/600x450/111915/2ecc71?text=Nature+Photo'"
               class="w-full h-full object-cover" loading="lazy" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-2.5">
@@ -871,7 +906,7 @@ create policy "Public photos bucket" on storage.objects
           <article onclick="openAlbumModal('${escapeHtml(album.id)}')"
             class="thumb-zoom glass rounded-3xl overflow-hidden cursor-pointer hover:border-emerald-500/40 transition flex flex-col group">
             <div class="relative aspect-[16/11] overflow-hidden bg-black/40">
-              <img src="${escapeHtml(cover)}" alt="${escapeHtml(album.album_name)}"
+              <img src="${escapeHtml(cover)}" alt="${escapeHtml(album.album_name)} — DADM Photos and Album"
                 onerror="this.src='https://placehold.co/800x560/111915/2ecc71?text=Nature+Album'"
                 class="w-full h-full object-cover" loading="lazy" />
               <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent opacity-70"></div>
@@ -913,7 +948,7 @@ create policy "Public photos bucket" on storage.objects
         grid.innerHTML = album.photos.map((p, idx) => `
           <button onclick="openLightboxForAlbum('${escapeHtml(album.id)}', ${idx})"
             class="thumb-zoom relative aspect-[4/3] rounded-2xl overflow-hidden bg-black/40 border border-white/10 group focus:outline-none">
-            <img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.title || album.album_name)}"
+            <img src="${escapeHtml(p.image_url)}" alt="${escapeHtml(p.title || album.album_name)} — DADM Photos and Album"
               onerror="this.src='https://placehold.co/600x450/111915/2ecc71?text=Photo'"
               class="w-full h-full object-cover" loading="lazy" />
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-2.5">
@@ -952,6 +987,7 @@ create policy "Public photos bucket" on storage.objects
       const img = document.getElementById('lb-img');
       img.style.opacity = '0.3';
       img.src = photo.image_url;
+      img.alt = `${photo.title || lightboxAlbumName} — DADM Photos and Album`;
       img.onload = () => { img.style.opacity = '1'; };
       document.getElementById('lb-title').textContent = photo.title || `Photo ${lightboxIndex + 1}`;
       const metaParts = [photo.place_taken, formatDate(photo.date_taken)].filter(Boolean);
@@ -1097,7 +1133,6 @@ create policy "Public photos bucket" on storage.objects
               if (dbErr) throw dbErr;
               uploadedPhotos.push(inserted);
             } else {
-              // Demo Mode fallback: read as Object URL / Data URL
               const dataUrl = await new Promise((resolve, reject) => {
                 const reader = new FileReader();
                 reader.onload = () => resolve(reader.result);
